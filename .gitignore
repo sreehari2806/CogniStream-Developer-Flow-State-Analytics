@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CogniStream environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Temporary files
+.DS_Store
+*.log
+
+# Test and development files
+.pytest_cache/
+.mypy_cache/

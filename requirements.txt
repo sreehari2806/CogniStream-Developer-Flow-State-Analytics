@@ -1,0 +1,13 @@
+# Data extraction
+requests
+
+# Data processing and analytics
+polars
+
+# Backend API
+fastapi
+uvicorn[standard]
+
+# Configuration management
+python-dotenv
+pydantic
