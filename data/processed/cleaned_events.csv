@@ -1,0 +1,11 @@
+event_id,developer_id,event_timestamp,source,event_type,repository,event_metadata
+EVT001,DEV001,2026-12-15T09:00:00.000000,VSCode,coding,CogniStream,"{""language"":""Python""}"
+EVT002,DEV001,2026-12-15T09:15:00.000000,GitHub,commit,CogniStream,"{""commit_message"":""Add initial ingestion setup""}"
+EVT003,DEV001,2026-12-15T09:20:00.000000,Slack,notification,CogniStream,"{""channel"":""development""}"
+EVT004,DEV001,2026-12-15T09:25:00.000000,VSCode,context_switch,CogniStream,"{""from"":""coding"",""to"":""Slack""}"
+EVT005,DEV001,2026-12-15T09:40:00.000000,VSCode,coding,CogniStream,"{""language"":""Python""}"
+EVT006,DEV002,2026-12-15T10:00:00.000000,VSCode,coding,CogniStream,"{""language"":""JavaScript""}"
+EVT007,DEV002,2026-12-15T10:20:00.000000,Slack,notification,CogniStream,"{""channel"":""general""}"
+EVT008,DEV002,2026-12-15T10:30:00.000000,GitHub,commit,CogniStream,"{""commit_message"":""Update dashboard components""}"
+EVT009,DEV002,2026-12-15T10:45:00.000000,VSCode,coding_session_ended,CogniStream,"{""duration_minutes"":45}"
+EVT010,DEV001,2026-12-15T11:00:00.000000,VSCode,coding_session_ended,CogniStream,"{""duration_minutes"":60}"

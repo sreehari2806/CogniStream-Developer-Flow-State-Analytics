@@ -51,3 +51,40 @@ Day 1: Project initialization and environment setup.
 ## Author
 
 Sreehari
+
+## Day 2 - Data Processing and Initial Analytics
+
+Completed the initial data engineering and processing tasks.
+
+### Work Completed
+
+- Designed a common event schema for developer activities.
+- Created a synthetic dataset containing 10 developer activity events.
+- Included GitHub, Slack, and VS Code as data sources.
+- Validated the dataset using Polars.
+- Checked for missing values and duplicate event IDs.
+- Converted event timestamps into datetime format.
+- Sorted events chronologically.
+- Generated activity metrics by event type and data source.
+
+### Generated Files
+
+- `docs/event_schema.md` - Common event schema documentation.
+- `data/raw/developer_events.csv` - Synthetic raw activity data.
+- `data/processed/cleaned_events.csv` - Cleaned activity data.
+- `data/processed/events_by_type.csv` - Activity counts by type.
+- `data/processed/events_by_source.csv` - Activity counts by source.
+
+### Initial Dataset Results
+
+- Total events: 10
+- Unique developers: 2
+- Data sources: 3
+- Missing values: 0
+- Unique event IDs: 10
+
+### Processing Technologies
+
+Python and Polars.
+
+Note: The current dataset contains synthetic records for development and testing. It does not represent actual developer productivity measurements.

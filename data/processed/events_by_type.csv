@@ -1,0 +1,6 @@
+event_type,event_count
+coding,3
+coding_session_ended,2
+commit,2
+context_switch,1
+notification,2
