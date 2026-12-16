@@ -88,3 +88,31 @@ Completed the initial data engineering and processing tasks.
 Python and Polars.
 
 Note: The current dataset contains synthetic records for development and testing. It does not represent actual developer productivity measurements.
+
+
+## Day 3 - ClickHouse Database Integration
+
+### Work Completed
+- Installed ClickHouse using Docker.
+- Configured and started the ClickHouse server.
+- Created the cognistream database.
+- Created the developer_events table.
+- Imported the cleaned developer activity CSV.
+- Verified all 10 records in ClickHouse.
+- Executed SQL queries to analyse events by source and event type.
+
+### Database Configuration
+- Database: cognistream
+- Table: developer_events
+- Deployment: Docker Desktop
+- HTTP Port: 8123
+- Native Port: 9000
+
+### Initial Analytics Results
+- Total events: 10
+- GitHub events: 2
+- Slack events: 2
+- VSCode events: 6
+
+### Development Status
+Day 3: ClickHouse setup and initial data integration completed.
