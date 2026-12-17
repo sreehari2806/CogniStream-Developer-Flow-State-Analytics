@@ -11,3 +11,6 @@ uvicorn[standard]
 # Configuration management
 python-dotenv
 pydantic
+
+# ClickHouse database connection
+clickhouse-connect

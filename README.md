@@ -116,3 +116,32 @@ Note: The current dataset contains synthetic records for development and testing
 
 ### Development Status
 Day 3: ClickHouse setup and initial data integration completed.
+
+
+## Day 4 - Python and ClickHouse Integration
+
+### Work Completed
+- Installed the clickhouse-connect Python library.
+- Added the new dependency to requirements.txt.
+- Created a reusable ClickHouse database connection module.
+- Successfully connected Python to ClickHouse.
+- Retrieved developer activity records using Python.
+- Executed SQL analytics directly through Python.
+
+### Python Modules Created
+- src/database/clickhouse_connection.py
+- src/database/test_connection.py
+- src/processing/fetch_events.py
+- src/processing/clickhouse_metrics.py
+
+### Analytics Results
+- Total events: 10
+- Unique developers: 2
+- GitHub events: 2
+- Slack events: 2
+- VSCode events: 6
+
+### Development Status
+Day 4: Python and ClickHouse integration completed.
+
+Note: The current dataset contains synthetic developer activity records for development and testing.
