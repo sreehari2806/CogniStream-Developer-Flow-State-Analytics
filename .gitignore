@@ -239,3 +239,11 @@ __pycache__/
 # Test and development files
 .pytest_cache/
 .mypy_cache/
+
+# Apache Airflow generated files
+airflow/logs/
+airflow/config/
+airflow/docker-compose-backup.yaml
+
+# Accidental duplicate Compose file
+/docker-compose.yaml
