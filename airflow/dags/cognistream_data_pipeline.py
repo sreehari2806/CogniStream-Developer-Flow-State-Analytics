@@ -6,7 +6,7 @@ from airflow.providers.standard.operators.bash import BashOperator
 
 with DAG(
     dag_id="cognistream_data_pipeline",
-    description="Validate and clean developer activity data",
+    description="Validate, clean and load developer activity data",
     start_date=datetime(2026, 12, 19, tzinfo=timezone.utc),
     schedule=None,
     catchup=False,
@@ -29,4 +29,12 @@ with DAG(
         ),
     )
 
-    validate_events >> clean_events
+    load_events = BashOperator(
+        task_id="load_developer_events",
+        bash_command=(
+            "cd /opt/airflow/project && "
+            "python -m src.database.load_events"
+        ),
+    )
+
+    validate_events >> clean_events >> load_events

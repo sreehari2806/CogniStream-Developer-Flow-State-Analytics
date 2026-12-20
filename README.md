@@ -145,3 +145,32 @@ Day 3: ClickHouse setup and initial data integration completed.
 Day 4: Python and ClickHouse integration completed.
 
 Note: The current dataset contains synthetic developer activity records for development and testing.
+
+## Day 6 – Automated ClickHouse Loading with Airflow
+
+### Work Completed
+
+- Created a Python loader to load cleaned developer activity events into ClickHouse.
+- Implemented duplicate checking using event IDs.
+- Configured ClickHouse connectivity between Airflow and the host machine.
+- Added clickhouse-connect to the custom Airflow Docker image.
+- Integrated the loading script into the Airflow DAG.
+
+### Airflow Pipeline
+
+1. Validate developer events.
+2. Clean developer events.
+3. Load developer events into ClickHouse.
+
+### Verification Results
+
+- All three Airflow tasks completed successfully.
+- Airflow worker connected successfully to ClickHouse.
+- Verified 10 existing records in ClickHouse.
+- Confirmed duplicate events were skipped.
+
+### Development Status
+
+Day 6: Automated Airflow and ClickHouse data loading completed.
+
+Note: The current dataset contains synthetic developer activity records for development and testing.
