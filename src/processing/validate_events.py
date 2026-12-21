@@ -1,12 +1,13 @@
+
 import polars as pl
 
-# Load the developer activity CSV file
-file_path = "data/raw/developer_events.csv"
+# Load the combined mock API developer activity data
+file_path = "data/raw/ingested_developer_events.csv"
 
 df = pl.read_csv(file_path)
 
 # Display the dataset
-print("Developer Activity Dataset:")
+print("Mock API Developer Activity Dataset:")
 print(df)
 
 # Display basic information

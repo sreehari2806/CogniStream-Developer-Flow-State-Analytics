@@ -1,0 +1,29 @@
+[
+    {
+        "event_id": "ide_001",
+        "developer_id": "developer_01",
+        "event_timestamp": "2026-12-21T09:20:00Z",
+        "source": "VSCode",
+        "event_type": "coding",
+        "repository": "unknown",
+        "event_metadata": "{\"file\": \"main.py\"}"
+    },
+    {
+        "event_id": "ide_002",
+        "developer_id": "developer_02",
+        "event_timestamp": "2026-12-21T10:00:00Z",
+        "source": "VSCode",
+        "event_type": "context_switch",
+        "repository": "unknown",
+        "event_metadata": "{\"file\": \"analytics.py\"}"
+    },
+    {
+        "event_id": "ide_003",
+        "developer_id": "developer_01",
+        "event_timestamp": "2026-12-21T10:45:00Z",
+        "source": "VSCode",
+        "event_type": "coding",
+        "repository": "unknown",
+        "event_metadata": "{\"file\": \"data_processor.py\"}"
+    }
+]

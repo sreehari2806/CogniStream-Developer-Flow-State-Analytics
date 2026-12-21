@@ -1,0 +1,20 @@
+[
+    {
+        "event_id": "sl_001",
+        "developer_id": "developer_01",
+        "event_timestamp": "2026-12-21T09:45:00Z",
+        "source": "Slack",
+        "event_type": "notification",
+        "repository": "unknown",
+        "event_metadata": "{\"channel\": \"engineering\", \"message\": \"Started working on project alpha\"}"
+    },
+    {
+        "event_id": "sl_002",
+        "developer_id": "developer_02",
+        "event_timestamp": "2026-12-21T10:30:00Z",
+        "source": "Slack",
+        "event_type": "notification",
+        "repository": "unknown",
+        "event_metadata": "{\"channel\": \"engineering\", \"message\": \"Reviewing the latest pull request\"}"
+    }
+]

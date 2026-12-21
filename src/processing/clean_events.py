@@ -1,15 +1,16 @@
+
 import polars as pl
 
 # File locations
-input_path = "data/raw/developer_events.csv"
+input_path = "data/raw/ingested_developer_events.csv"
 output_path = "data/processed/cleaned_events.csv"
 
-# Load raw developer activity data
+# Load raw mock API developer activity data
 df = pl.read_csv(input_path)
 
 # Convert event_timestamp from string to datetime
 df = df.with_columns(
-    pl.col("event_timestamp").str.to_datetime()
+    pl.col("event_timestamp").str.to_datetime(time_zone="UTC")
 )
 
 # Remove duplicate event IDs

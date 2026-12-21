@@ -174,3 +174,45 @@ Note: The current dataset contains synthetic developer activity records for deve
 Day 6: Automated Airflow and ClickHouse data loading completed.
 
 Note: The current dataset contains synthetic developer activity records for development and testing.
+
+## Day 7 – Mock API Data Ingestion with Airflow
+
+### Work Completed
+
+- Created mock GitHub event extraction using Python.
+- Created mock Slack notification extraction.
+- Created mock VS Code activity extraction.
+- Standardized events from all three sources using a common event schema.
+- Combined extracted JSON datasets into a single file.
+- Converted combined JSON data into CSV format.
+- Updated validation and cleaning scripts to process the newly ingested data.
+- Integrated all ingestion and processing steps into the Airflow DAG.
+
+### Airflow Pipeline
+
+The updated `cognistream_data_pipeline` contains eight sequential tasks:
+
+1. Extract GitHub events.
+2. Extract Slack events.
+3. Extract IDE events.
+4. Combine ingested events.
+5. Convert JSON to CSV.
+6. Validate developer events.
+7. Clean developer events.
+8. Load developer events into ClickHouse.
+
+### Verification Results
+
+- GitHub mock events: 3.
+- Slack mock events: 2.
+- VS Code mock events: 3.
+- Total newly ingested events: 8.
+- All eight event IDs were unique.
+- Airflow DAG execution completed successfully.
+- Verified 18 total records in ClickHouse (10 original + 8 new events).
+
+### Development Status
+
+Day 7: Mock API ingestion and Airflow pipeline integration completed.
+
+**Note:** The current extractors use simulated data rather than live external API connections. Automatic daily scheduling and fresh event generation remain future improvements.

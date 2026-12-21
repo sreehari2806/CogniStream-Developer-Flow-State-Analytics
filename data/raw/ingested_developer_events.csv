@@ -1,0 +1,9 @@
+event_id,developer_id,event_timestamp,source,event_type,repository,event_metadata
+gh_001,developer_01,2026-12-21T09:30:00Z,GitHub,commit,team/project-alpha,"{""github_event_type"": ""PushEvent""}"
+gh_002,developer_02,2026-12-21T10:15:00Z,GitHub,notification,team/project-alpha,"{""github_event_type"": ""PullRequestEvent""}"
+gh_003,developer_01,2026-12-21T11:00:00Z,GitHub,commit,team/project-beta,"{""github_event_type"": ""PushEvent""}"
+sl_001,developer_01,2026-12-21T09:45:00Z,Slack,notification,unknown,"{""channel"": ""engineering"", ""message"": ""Started working on project alpha""}"
+sl_002,developer_02,2026-12-21T10:30:00Z,Slack,notification,unknown,"{""channel"": ""engineering"", ""message"": ""Reviewing the latest pull request""}"
+ide_001,developer_01,2026-12-21T09:20:00Z,VSCode,coding,unknown,"{""file"": ""main.py""}"
+ide_002,developer_02,2026-12-21T10:00:00Z,VSCode,context_switch,unknown,"{""file"": ""analytics.py""}"
+ide_003,developer_01,2026-12-21T10:45:00Z,VSCode,coding,unknown,"{""file"": ""data_processor.py""}"

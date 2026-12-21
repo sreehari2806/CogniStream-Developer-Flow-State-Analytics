@@ -1,0 +1,29 @@
+[
+    {
+        "event_id": "gh_001",
+        "developer_id": "developer_01",
+        "event_timestamp": "2026-12-21T09:30:00Z",
+        "source": "GitHub",
+        "event_type": "commit",
+        "repository": "team/project-alpha",
+        "event_metadata": "{\"github_event_type\": \"PushEvent\"}"
+    },
+    {
+        "event_id": "gh_002",
+        "developer_id": "developer_02",
+        "event_timestamp": "2026-12-21T10:15:00Z",
+        "source": "GitHub",
+        "event_type": "notification",
+        "repository": "team/project-alpha",
+        "event_metadata": "{\"github_event_type\": \"PullRequestEvent\"}"
+    },
+    {
+        "event_id": "gh_003",
+        "developer_id": "developer_01",
+        "event_timestamp": "2026-12-21T11:00:00Z",
+        "source": "GitHub",
+        "event_type": "commit",
+        "repository": "team/project-beta",
+        "event_metadata": "{\"github_event_type\": \"PushEvent\"}"
+    }
+]
