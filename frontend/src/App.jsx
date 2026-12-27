@@ -128,7 +128,7 @@ function App() {
 
         {/* Summary Metrics */}
 
-        <Grid numItems={1} numItemsSm={2} numItemsLg={4} className="gap-6">
+        <Grid numItems={1} numItemsSm={2} numItemsLg={3} className="gap-6">
 
           <Col>
             <Card>
@@ -162,6 +162,20 @@ function App() {
             </Card>
           </Col>
 
+          <Col>
+            <Card>
+              <Text>Total Commits</Text>
+              <Metric>{summary?.total_commits ?? "--"}</Metric>
+              <Text>Recorded commits</Text>
+            </Card>
+          </Col>
+          <Col>
+            <Card>
+              <Text>Coding Hours</Text>
+              <Metric>{summary?.total_coding_hours ?? "--"}</Metric>
+              <Text>Recorded coding duration</Text>
+            </Card>
+          </Col>
         </Grid>
 
         {/* Analytics Charts */}

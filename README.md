@@ -252,6 +252,8 @@ Day 7: Mock API ingestion and Airflow pipeline integration completed.
 - Total developer events summary.
 - Number of developers.
 - Number of connected activity sources.
+- Total commit count.
+- Recorded coding hours.
 - Latest ingestion summary.
 - Events by source visualization.
 - Source distribution visualization.
@@ -268,4 +270,8 @@ Day 7: Mock API ingestion and Airflow pipeline integration completed.
 
 Day 8: Frontend dashboard development and production build verification completed.
 
-**Note:** The current dashboard uses sample frontend data. Live integration with the backend analytics API remains a future improvement.
+Day 9: FastAPI analytics endpoints and ClickHouse metrics integration completed.
+
+Day 10: Integrated live API metrics into the React dashboard, added commit and coding-hour KPIs, corrected the six-card layout, and verified the production build.
+
+**Note:** The dashboard retrieves analytics from the FastAPI backend, which queries the ClickHouse database. The project currently uses synthetic developer activity data.
